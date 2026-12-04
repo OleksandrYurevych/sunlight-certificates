@@ -1,2 +1,4 @@
-# sunlight-certificates
-Private certificate generator for Light of the Sun
+# Sunlight Certificate Studio v0.01
+Private staff certificate generator. Prototype artwork only; original seal and signature not included. Five English appreciation certificates, Ukrainian/English UI, portrait/landscape A4, PNG and raster PDF. No email or shared issuance registry yet. Random serials, no permanent registry. No personal data sent by certificate rendering.
+
+Deployment: Cloudflare Workers with Wrangler. Configure ACCESS_CODE and SESSION_SECRET via encrypted worker secrets (use a long random session secret; never commit either). The worker refuses requests without both secrets and the login rate limiter. Shared access code grants identical rights to all holders; use a stronger code before production and rotate it when staff access changes. No GitHub Pages deployment. Test login, logout, exports and device layout before production. Final artwork must be integrated and rights verified before issuance.
